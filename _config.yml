@@ -1,0 +1,5 @@
+# GitHub Pages builds the site with Jekyll. index.html and assets/ have no
+# front matter, so they are copied as-is. Files listed here are not published.
+exclude:
+  - CLAUDE.md
+  - README.md

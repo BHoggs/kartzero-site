@@ -5,8 +5,9 @@ https://kartzero.hoggi.nz/ (custom domain set by the `CNAME` file).
 
 It is plain static HTML and CSS with no build step: `index.html`,
 `assets/style.css` and the screenshots in `assets/img/` (copied from the
-operator manual in the main KartZero repository). `.nojekyll` stops GitHub
-Pages from running Jekyll.
+operator manual in the main KartZero repository). GitHub Pages builds it with
+Jekyll, and `_config.yml` keeps repo-only files such as this README off the
+published site.
 
 ## Preview
 
