@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#1a1a2e">
   <meta property="og:title" content="KartZero · Timing software for rental kart tracks">
   <meta property="og:description" content="Free timing software for rental kart tracks, with an open ecosystem for timing hardware and integrations.">
-  <meta property="og:image" content="assets/img/race-control-v2.png">
+  <meta property="og:image" content="assets/img/race-control.png">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/style.css">
 </head>
@@ -30,8 +30,8 @@
         <h1>Free timing software for rental kart tracks</h1>
         <p class="lead">KartZero counts laps from your existing decoder, runs your sessions and events, and shows live results on the screens around your venue.</p>
         <figure class="fig hero-shot">
-          <a class="shot frame" href="assets/img/race-control-v2.png">
-            <img src="assets/img/race-control-v2.png" width="1440" height="900" alt="Race Control board showing every kart on track across two running sessions, with flag buttons and karts to bring in">
+          <a class="shot frame" href="assets/img/race-control.png">
+            <img src="assets/img/race-control.png" width="1440" height="700" alt="Race Control for a running session, with the live leaderboard, session controls and flag buttons">
           </a>
         </figure>
       </div>
@@ -61,10 +61,10 @@
             </ul>
           </div>
           <figure class="fig">
-            <a class="shot frame" href="assets/img/race-control-v2-upcoming.png">
-              <img src="assets/img/race-control-v2-upcoming.png" width="1196" height="560" loading="lazy" alt="Race Control v2 with two booked sessions ready to start and drivers waiting to be assigned a kart">
+            <a class="shot frame" href="assets/img/race-control-v2.png">
+              <img src="assets/img/race-control-v2.png" width="1440" height="900" loading="lazy" alt="Race Control v2 showing every kart on track across two running sessions, with flag buttons and karts to bring in">
             </a>
-            <figcaption>Two booked sessions ready to start, with drivers waiting for a kart</figcaption>
+            <figcaption>Two sessions running at once, with finished karts listed on the right for marshals to bring in</figcaption>
           </figure>
         </article>
 
@@ -203,19 +203,20 @@
 
         <article class="feature">
           <div class="copy">
-            <h3>Passing archive</h3>
-            <p>Every passing from the decoder is saved before it's scored.</p>
+            <h3>Race reconstruction</h3>
+            <p>Fix timing errors or results after a race, then re-create or replace the session's results.</p>
             <ul>
-              <li>Recalculate a session that was stopped too early</li>
-              <li>Corrections keep the earlier versions of a result</li>
-              <li>One backup file holds everything</li>
+              <li>Every passing from the decoder is archived, including ones that didn't count</li>
+              <li>Fix missed or doubled crossings, and kart changes recorded on the wrong lap</li>
+              <li>Recover a session that was stopped too early or run with the wrong rules</li>
+              <li>Preview the new result, then publish it as a new session or in place of the original</li>
             </ul>
           </div>
           <figure class="fig">
             <a class="shot frame" href="assets/img/reconstruction-define.png">
-              <img src="assets/img/reconstruction-define.png" width="1196" height="980" loading="lazy" alt="Passing archive and reconstruction page for recalculating a session from saved passings">
+              <img src="assets/img/reconstruction-define.png" width="1196" height="980" loading="lazy" alt="Race reconstruction page: choosing the original session, its time window and the rules to recalculate with">
             </a>
-            <figcaption>Recalculating a session from the passing archive</figcaption>
+            <figcaption>Reconstructing a session from its archived passings</figcaption>
           </figure>
         </article>
 
