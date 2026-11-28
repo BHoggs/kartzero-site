@@ -1,7 +1,7 @@
 # kartzero-site
 
 The marketing site for KartZero, served by GitHub Pages at
-https://bhoggs.github.io/kartzero-site/.
+https://kartzero.hoggi.nz/ (custom domain set by the `CNAME` file).
 
 It is plain static HTML and CSS with no build step: `index.html`,
 `assets/style.css` and the screenshots in `assets/img/` (copied from the
