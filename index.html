@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>KartZero · Kart timing without the baggage</title>
-  <meta name="description" content="KartZero is real-time lap timing for rental and league karting: race control, spectator screens, events and leagues, with an open MQTT and REST ecosystem.">
+  <title>KartZero · Timing software for rental kart tracks</title>
+  <meta name="description" content="KartZero is free, open timing software for rental kart tracks: race control, spectator screens, events and leagues, with MQTT and REST integrations.">
   <meta name="theme-color" content="#1a1a2e">
-  <meta property="og:title" content="KartZero · Kart timing without the baggage">
-  <meta property="og:description" content="Real-time lap timing for rental and league karting. Now in private beta.">
+  <meta property="og:title" content="KartZero · Timing software for rental kart tracks">
+  <meta property="og:description" content="Free, open timing software for rental kart tracks.">
   <meta property="og:image" content="assets/img/race-control-v2.png">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/style.css">
@@ -19,7 +19,7 @@
       <nav aria-label="Sections">
         <a href="#features">Features</a>
         <a href="#ecosystem">Ecosystem</a>
-        <a class="btn btn-small" href="#beta">Private beta</a>
+        <a href="#about">About</a>
       </nav>
     </div>
   </header>
@@ -27,13 +27,8 @@
   <main id="top">
     <section class="hero">
       <div class="wrap">
-        <span class="badge">Private beta</span>
-        <h1>Kart timing, without the baggage.</h1>
-        <p class="lead">No lock-in contracts, no servers to babysit, and it works with the decoder you already have. Real-time timing for rental and league karting.</p>
-        <div class="actions">
-          <a class="btn" href="mailto:brett@hoggi.nz?subject=KartZero%20beta">Request beta access</a>
-          <a class="btn btn-ghost" href="#features">See the features</a>
-        </div>
+        <h1>Free, open timing software for rental kart tracks</h1>
+        <p class="lead">KartZero counts laps from your existing decoder, runs your sessions and events, and shows live results on the screens around your venue.</p>
         <a class="shot frame hero-shot" href="assets/img/race-control-v2.png">
           <img src="assets/img/race-control-v2.png" width="1440" height="900" alt="Race Control board showing every kart on track across two running sessions, with flag buttons and karts to bring in">
         </a>
@@ -42,17 +37,17 @@
 
     <section id="features" class="features">
       <div class="wrap">
-        <h2 class="section-title">Everything a track needs on race day</h2>
+        <h2 class="section-title">Everything you need to manage rental kart timing and events</h2>
 
         <article class="feature">
           <div class="copy">
-            <h3>Run every session at once</h3>
-            <p>Book sessions ahead, then run them side by side from one board.</p>
+            <h3>Race Control</h3>
+            <p>Book sessions ahead of time and run several at once from a single board.</p>
             <ul>
-              <li>Every kart on track at a glance, coloured by session</li>
-              <li>Give waiting drivers a kart, right up to the start</li>
-              <li>Swap karts mid-race without losing a lap</li>
-              <li>Shows marshals which karts to bring in</li>
+              <li>Each kart on track has a tile, coloured by its session</li>
+              <li>Drivers still waiting for a kart are listed, ready to be assigned one</li>
+              <li>Kart swaps mid-session keep a driver's laps together</li>
+              <li>Karts whose race is over are listed so marshals know to bring them in</li>
             </ul>
           </div>
           <a class="shot frame" href="assets/img/race-control-v2-upcoming.png">
@@ -63,10 +58,10 @@
         <article class="feature">
           <div class="copy">
             <h3>Spectator screens</h3>
-            <p>Live timing on every TV in the building. No PIN, no app.</p>
+            <p>Live timing for the TVs at your venue. Screens run in an ordinary web browser and don't need a sign-in.</p>
             <ul>
-              <li>Leaderboards and highlights, side by side</li>
-              <li>A huge on-track ladder drivers can read as they pass</li>
+              <li>Leaderboards, lap times, lap charts and highlights</li>
+              <li>A large on-track ladder that drivers can read as they go past</li>
               <li>Updates within a moment of each crossing</li>
             </ul>
           </div>
@@ -82,28 +77,33 @@
 
         <article class="feature">
           <div class="copy">
-            <h3>Your screens, your way</h3>
-            <p>Name a screen, choose its views, and point a TV at it.</p>
+            <h3>Public display management</h3>
+            <p>Every screen at the venue is set up from one admin page.</p>
             <ul>
-              <li>Leaderboard, best laps, lap times, lap chart, highlights</li>
-              <li>Upcoming sessions for the queue</li>
-              <li>Your venue's theme and logo</li>
+              <li>Give each TV a name and its own address</li>
+              <li>Choose which sessions, views and theme each one shows, and what it shows between sessions</li>
+              <li>Changes reach the TVs straight away, so nobody has to touch them</li>
             </ul>
           </div>
-          <a class="shot frame" href="assets/img/display-edit.png">
-            <img src="assets/img/display-edit.png" width="1600" height="900" loading="lazy" alt="Edit Display dialog choosing the screen type and which views appear on it">
-          </a>
+          <div class="shot-stack">
+            <a class="shot frame" href="assets/img/displays.png">
+              <img src="assets/img/displays.png" width="1600" height="900" loading="lazy" alt="Displays list with a Grandstand screen showing all running sessions and a Pit TV showing one session">
+            </a>
+            <a class="shot frame" href="assets/img/display-edit.png">
+              <img src="assets/img/display-edit.png" width="1600" height="900" loading="lazy" alt="Edit Display dialog choosing the screen type and which views appear on it">
+            </a>
+          </div>
         </article>
 
         <article class="feature">
           <div class="copy">
-            <h3>Events &amp; leagues on autopilot</h3>
-            <p>Describe the night once. KartZero builds and fills every session.</p>
+            <h3>Event &amp; league automation</h3>
+            <p>Set up an event's format once. KartZero creates and fills in the sessions as the night goes on.</p>
             <ul>
-              <li>Creates the heats, races and finals for you</li>
-              <li>Seeds grids from qualifying or the last race</li>
-              <li>Splits drivers into A and B finals</li>
-              <li>Draws karts fairly and adds up the points</li>
+              <li>Heats, races and finals are created from the format</li>
+              <li>Grids are seeded from qualifying or earlier races</li>
+              <li>Drivers are split into A and B finals by their results</li>
+              <li>Karts are drawn at random, and points add up across a league</li>
             </ul>
           </div>
           <div class="shot-stack">
@@ -118,12 +118,12 @@
 
         <article class="feature">
           <div class="copy">
-            <h3>Every lap, analysed</h3>
-            <p>The story of every session, ready the moment it ends.</p>
+            <h3>Results and analysis</h3>
+            <p>Each session keeps its lap chart, lap times and highlights, and results can be printed.</p>
             <ul>
               <li>Lap charts, lap times, overtakes and pit stops</li>
-              <li>Printed results for drivers to take home</li>
-              <li>Driver history across visits</li>
+              <li>Printable results sheets</li>
+              <li>Each driver's history across visits</li>
             </ul>
           </div>
           <div class="shot-stack">
@@ -138,12 +138,12 @@
 
         <article class="feature">
           <div class="copy">
-            <h3>Nothing is lost</h3>
-            <p>Every passing is saved before it's scored.</p>
+            <h3>Passing archive</h3>
+            <p>Every passing from the decoder is saved before it's scored.</p>
             <ul>
-              <li>Recalculate a race that was stopped too early</li>
-              <li>Corrections keep the full result history</li>
-              <li>A single file backs up everything</li>
+              <li>Recalculate a session that was stopped too early</li>
+              <li>Corrections keep the earlier versions of a result</li>
+              <li>One backup file holds everything</li>
             </ul>
           </div>
           <a class="shot frame" href="assets/img/reconstruction-define.png">
@@ -153,12 +153,12 @@
 
         <article class="feature">
           <div class="copy">
-            <h3>Simple to run</h3>
-            <p>One timing PC. Everyone else just opens a browser.</p>
+            <h3>Running it</h3>
+            <p>KartZero runs on one PC at the track. Staff and screens connect with a web browser.</p>
             <ul>
               <li>Windows, Linux or Raspberry Pi</li>
-              <li>No web server, database or runtime to install</li>
-              <li>A launcher for adapters, backups and restores</li>
+              <li>Doesn't need a separate web or database server</li>
+              <li>A launcher handles adapters, backups and restores</li>
             </ul>
           </div>
           <a class="shot frame" href="assets/img/launcher.png">
@@ -171,33 +171,38 @@
     <section id="ecosystem" class="ecosystem">
       <div class="wrap">
         <h2 class="section-title">An open ecosystem</h2>
-        <p class="section-lead">KartZero isn't a closed box. Plug in your decoder, connect flag lights and scoreboards, or build your own.</p>
+        <p class="section-lead">KartZero is designed to work with other hardware and software, and its interfaces are documented.</p>
         <div class="cards">
           <div class="card">
             <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h3l2-5 4 10 2-5h5"/></svg>
             <h3>Timing adapters</h3>
-            <p>AMB/MYLAPS and Vostok decoders out of the box, plus a simulator. Running something else? Adapters can be added for new timing systems.</p>
+            <p>Adapters for AMB/MYLAPS and Vostok decoders are included, along with a simulator. Other timing systems can be supported by adding a new adapter.</p>
           </div>
           <div class="card">
             <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="2"/><path d="M8.5 8.5a5 5 0 0 0 0 7M15.5 8.5a5 5 0 0 1 0 7M5.6 5.6a9 9 0 0 0 0 12.8M18.4 5.6a9 9 0 0 1 0 12.8"/></svg>
-            <h3>Built-in MQTT 5</h3>
-            <p>Marshal panels, flag lights and scoreboards connect straight to the engine's broker. WebSocket included for browser apps.</p>
+            <h3>MQTT</h3>
+            <p>The engine has a built-in MQTT 5 broker. Marshal panels, flag lights and scoreboards connect to it directly, and browser apps can use it over WebSocket.</p>
           </div>
           <div class="card">
             <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6l-5 6 5 6M16 6l5 6-5 6"/></svg>
             <h3>REST API</h3>
-            <p>Read sessions, leaderboards, laps and flags as JSON, ready for your own website, app or LED board.</p>
+            <p>Sessions, leaderboards, laps and flags are available as JSON, for your own website, app or LED board.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="beta" class="beta">
-      <div class="wrap beta-inner">
-        <span class="badge">Private beta</span>
-        <h2>Want to try KartZero at your track?</h2>
-        <p>KartZero is in private beta. Get in touch to take part.</p>
-        <a class="btn" href="mailto:brett@hoggi.nz?subject=KartZero%20beta">brett@hoggi.nz</a>
+    <section id="about" class="about">
+      <div class="wrap about-inner">
+        <h2>Why I built KartZero</h2>
+        <p>I built KartZero because we didn't want to pay what some of the market leaders charge for timing software. It also seemed like a good chance to give rental kart tracks a more open ecosystem, where you can connect your own hardware and use your own data however you like.</p>
+        <p>And yes, a few AI agents were harmed in the making of it. But it's free, so what more could you want?</p>
+        <p class="signoff">Brett Hoggins</p>
+
+        <div class="contact">
+          <h3>Private beta</h3>
+          <p>KartZero is currently in private beta. If you're interested in helping me test and develop it, please get in touch at <a href="mailto:brett@hoggi.nz?subject=KartZero">brett@hoggi.nz</a>.</p>
+        </div>
       </div>
     </section>
   </main>
