@@ -17,9 +17,9 @@
     <div class="wrap nav-inner">
       <a class="brand" href="#top" aria-label="KartZero home"><span class="brand-mark" aria-hidden="true"></span>KartZero</a>
       <nav aria-label="Sections">
+        <a href="#about">Why KartZero?</a>
         <a href="#features">Features</a>
         <a href="#ecosystem">Ecosystem</a>
-        <a href="#about">About</a>
       </nav>
     </div>
   </header>
@@ -32,6 +32,14 @@
         <a class="shot frame hero-shot" href="assets/img/race-control-v2.png">
           <img src="assets/img/race-control-v2.png" width="1440" height="900" alt="Race Control board showing every kart on track across two running sessions, with flag buttons and karts to bring in">
         </a>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="wrap about-inner">
+        <h2>Why KartZero?</h2>
+        <p>I built KartZero because we didn't want to pay what some of the market leaders charge for timing software. It also seemed like a good chance to give rental kart tracks a more open ecosystem, where you can connect your own hardware and use your own data however you like.</p>
+        <p>And yes, a few AI agents were harmed in the making of it. But it's free, so what more could you want?</p>
       </div>
     </section>
 
@@ -57,12 +65,34 @@
 
         <article class="feature">
           <div class="copy">
+            <h3>Driver management</h3>
+            <p>Keep regular drivers on file and follow their results over time, or use guests for arrive-and-drive sessions.</p>
+            <ul>
+              <li>Permanent drivers build up a history of every session, lap and kart</li>
+              <li>Guests are one-off names for walk-in customers</li>
+              <li>Karts can join a session as they cross the line, under the kart's default driver or as a guest</li>
+              <li>A guest who comes back can be moved to a permanent driver, laps and all</li>
+            </ul>
+          </div>
+          <div class="shot-stack">
+            <a class="shot frame" href="assets/img/drivers.png">
+              <img src="assets/img/drivers.png" width="1440" height="640" loading="lazy" alt="Drivers page with a driver's session history and the karts they drove">
+            </a>
+            <a class="shot frame" href="assets/img/driver-picker.png">
+              <img src="assets/img/driver-picker.png" width="644" height="217" loading="lazy" alt="Adding a driver to a session: a guest for this session only, a known driver, or a new driver">
+            </a>
+          </div>
+        </article>
+
+        <article class="feature">
+          <div class="copy">
             <h3>Spectator screens</h3>
             <p>Live timing for the TVs at your venue. Screens run in an ordinary web browser and don't need a sign-in.</p>
             <ul>
-              <li>Leaderboards, lap times, lap charts and highlights</li>
+              <li>Leaderboards, lap times, lap charts, highlights and upcoming sessions</li>
               <li>A large on-track ladder that drivers can read as they go past</li>
-              <li>Updates within a moment of each crossing</li>
+              <li>Each screen can be customised: its views, how many sessions it shows, and how often views rotate</li>
+              <li>Your venue's own theme and logo</li>
             </ul>
           </div>
           <div class="shot-stack">
@@ -192,17 +222,28 @@
       </div>
     </section>
 
-    <section id="about" class="about">
-      <div class="wrap about-inner">
-        <h2>Why I built KartZero</h2>
-        <p>I built KartZero because we didn't want to pay what some of the market leaders charge for timing software. It also seemed like a good chance to give rental kart tracks a more open ecosystem, where you can connect your own hardware and use your own data however you like.</p>
-        <p>And yes, a few AI agents were harmed in the making of it. But it's free, so what more could you want?</p>
-        <p class="signoff">Brett Hoggins</p>
-
-        <div class="contact">
-          <h3>Private beta</h3>
-          <p>KartZero is currently in private beta. If you're interested in helping me test and develop it, please get in touch at <a href="mailto:brett@hoggi.nz?subject=KartZero">brett@hoggi.nz</a>.</p>
+    <section id="coming-soon" class="coming">
+      <div class="wrap">
+        <h2 class="section-title">Coming soon</h2>
+        <div class="cards cards-2">
+          <div class="card">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a4 4 0 0 1-.6-7.95A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9z"/><path d="M12 15V11M10 13l2-2 2 2"/></svg>
+            <h3>Cloud results</h3>
+            <p>Session results uploaded to the cloud, so customers can look up their times online.</p>
+          </div>
+          <div class="card">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg>
+            <h3>Live timing on your phone</h3>
+            <p>Live-timing pages in the cloud that customers can follow on their phone, at the track or from home.</p>
+          </div>
         </div>
+      </div>
+    </section>
+
+    <section id="beta" class="beta">
+      <div class="wrap beta-inner">
+        <h2>Private beta</h2>
+        <p>KartZero is currently in private beta. If you're interested in helping me test and develop it, please get in touch at <a href="mailto:brett@hoggi.nz?subject=KartZero">brett@hoggi.nz</a>.</p>
       </div>
     </section>
   </main>
