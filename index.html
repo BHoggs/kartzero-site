@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KartZero · Just add karts</title>
+  <meta name="description" content="KartZero is real-time lap timing for rental and league karting: race control, spectator screens, events and leagues, with an open MQTT and REST ecosystem.">
+  <meta name="theme-color" content="#1a1a2e">
+  <meta property="og:title" content="KartZero · Just add karts">
+  <meta property="og:description" content="Real-time lap timing for rental and league karting. Now in private beta.">
+  <meta property="og:image" content="assets/img/race-control-v2.png">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="KartZero home"><span class="brand-mark" aria-hidden="true"></span>KartZero</a>
+      <nav aria-label="Sections">
+        <a href="#features">Features</a>
+        <a href="#ecosystem">Ecosystem</a>
+        <a class="btn btn-small" href="#beta">Private beta</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <span class="badge">Private beta</span>
+        <h1>Just add karts.</h1>
+        <p class="lead">Real-time lap timing for rental and league karting, from the front desk to the grandstand TV.</p>
+        <div class="actions">
+          <a class="btn" href="mailto:brett@hoggi.nz?subject=KartZero%20beta">Request beta access</a>
+          <a class="btn btn-ghost" href="#features">See the features</a>
+        </div>
+        <a class="shot frame hero-shot" href="assets/img/race-control-v2.png">
+          <img src="assets/img/race-control-v2.png" width="1440" height="900" alt="Race Control board showing every kart on track across two running sessions, with flag buttons and karts to bring in">
+        </a>
+      </div>
+    </section>
+
+    <section id="features" class="features">
+      <div class="wrap">
+        <h2 class="section-title">Everything a track needs on race day</h2>
+
+        <article class="feature">
+          <div class="copy">
+            <h3>Race control</h3>
+            <p>Run every session from one screen.</p>
+            <ul>
+              <li>Start, stop and flag sessions in one click</li>
+              <li>Live leaderboard, gaps and pit stops</li>
+              <li>Kart swaps keep a driver's laps together</li>
+            </ul>
+          </div>
+          <a class="shot frame" href="assets/img/race-control.png">
+            <img src="assets/img/race-control.png" width="1440" height="700" loading="lazy" alt="Race Control for a running timed session, with leaderboard, session controls and flag buttons">
+          </a>
+        </article>
+
+        <article class="feature">
+          <div class="copy">
+            <h3>Spectator screens</h3>
+            <p>Live timing on every TV in the building. No PIN, no app.</p>
+            <ul>
+              <li>Leaderboards and highlights, side by side</li>
+              <li>A huge on-track ladder drivers can read as they pass</li>
+              <li>Updates within a moment of each crossing</li>
+            </ul>
+          </div>
+          <div class="shot-stack">
+            <a class="shot frame" href="assets/img/display-live-timing.png">
+              <img src="assets/img/display-live-timing.png" width="1600" height="900" loading="lazy" alt="Spectator display with two live sessions, each with a leaderboard and a highlights feed">
+            </a>
+            <a class="shot frame" href="assets/img/display-on-track.png">
+              <img src="assets/img/display-on-track.png" width="1600" height="900" loading="lazy" alt="On-track ladder with large kart numbers, gaps and last laps under a green flag banner">
+            </a>
+          </div>
+        </article>
+
+        <article class="feature">
+          <div class="copy">
+            <h3>Your screens, your way</h3>
+            <p>Name a screen, choose its views, and point a TV at it.</p>
+            <ul>
+              <li>Leaderboard, best laps, lap times, lap chart, highlights</li>
+              <li>Upcoming sessions for the queue</li>
+              <li>Your venue's theme and logo</li>
+            </ul>
+          </div>
+          <a class="shot frame" href="assets/img/display-edit.png">
+            <img src="assets/img/display-edit.png" width="1600" height="900" loading="lazy" alt="Edit Display dialog choosing the screen type and which views appear on it">
+          </a>
+        </article>
+
+        <article class="feature">
+          <div class="copy">
+            <h3>Events &amp; leagues</h3>
+            <p>League nights and group bookings, planned in minutes.</p>
+            <ul>
+              <li>Qualifying, heats and A/B finals</li>
+              <li>Seeded grids and fair kart draws</li>
+              <li>Points that add up across a championship</li>
+            </ul>
+          </div>
+          <a class="shot frame" href="assets/img/events.png">
+            <img src="assets/img/events.png" width="1440" height="940" loading="lazy" alt="League round with qualifying, two races and finals, showing heats, grids and karts">
+          </a>
+        </article>
+
+        <article class="feature">
+          <div class="copy">
+            <h3>Every lap, analysed</h3>
+            <p>The story of every session, ready the moment it ends.</p>
+            <ul>
+              <li>Lap charts and lap-by-lap times</li>
+              <li>Overtakes, fastest laps and pit stops</li>
+              <li>Driver history across visits</li>
+            </ul>
+          </div>
+          <div class="shot-stack">
+            <a class="shot frame" href="assets/img/session-lapchart.png">
+              <img src="assets/img/session-lapchart.png" width="1196" height="590" loading="lazy" alt="Lap chart plotting each driver's position lap by lap">
+            </a>
+            <a class="shot frame" href="assets/img/session-highlights.png">
+              <img src="assets/img/session-highlights.png" width="1196" height="520" loading="lazy" alt="Session highlights listing overtakes, pit stops and flags with times">
+            </a>
+          </div>
+        </article>
+
+        <article class="feature">
+          <div class="copy">
+            <h3>Nothing is lost</h3>
+            <p>Every passing is saved before it's scored.</p>
+            <ul>
+              <li>Recalculate a race that was stopped too early</li>
+              <li>Corrections keep the full result history</li>
+              <li>A single file backs up everything</li>
+            </ul>
+          </div>
+          <a class="shot frame" href="assets/img/reconstruction-define.png">
+            <img src="assets/img/reconstruction-define.png" width="1196" height="980" loading="lazy" alt="Passing archive and reconstruction page for recalculating a session from saved passings">
+          </a>
+        </article>
+
+        <article class="feature">
+          <div class="copy">
+            <h3>Simple to run</h3>
+            <p>One timing PC. Everyone else just opens a browser.</p>
+            <ul>
+              <li>Windows, Linux or Raspberry Pi</li>
+              <li>No web server, database or runtime to install</li>
+              <li>A launcher for adapters, backups and restores</li>
+            </ul>
+          </div>
+          <a class="shot frame" href="assets/img/launcher.png">
+            <img src="assets/img/launcher.png" width="994" height="321" loading="lazy" alt="KartZero launcher showing the running engine and a simulator adapter">
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section id="ecosystem" class="ecosystem">
+      <div class="wrap">
+        <h2 class="section-title">An open ecosystem</h2>
+        <p class="section-lead">KartZero isn't a closed box. Plug in your decoder, connect flag lights and scoreboards, or build your own.</p>
+        <div class="cards">
+          <div class="card">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h3l2-5 4 10 2-5h5"/></svg>
+            <h3>Timing adapters</h3>
+            <p>AMB/MYLAPS and Vostok decoders out of the box, a built-in simulator, and a documented contract for writing your own.</p>
+          </div>
+          <div class="card">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="2"/><path d="M8.5 8.5a5 5 0 0 0 0 7M15.5 8.5a5 5 0 0 1 0 7M5.6 5.6a9 9 0 0 0 0 12.8M18.4 5.6a9 9 0 0 1 0 12.8"/></svg>
+            <h3>Built-in MQTT 5</h3>
+            <p>Marshal panels, flag lights and scoreboards connect straight to the engine's broker. WebSocket included for browser apps.</p>
+          </div>
+          <div class="card">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6l-5 6 5 6M16 6l5 6-5 6"/></svg>
+            <h3>REST API</h3>
+            <p>Read sessions, leaderboards, laps and flags as JSON, ready for your own website, app or LED board.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="beta" class="beta">
+      <div class="wrap beta-inner">
+        <span class="badge">Private beta</span>
+        <h2>Want to try KartZero at your track?</h2>
+        <p>KartZero is in private beta. Get in touch to take part.</p>
+        <a class="btn" href="mailto:brett@hoggi.nz?subject=KartZero%20beta">brett@hoggi.nz</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">KartZero © 2026 Brett Hoggins</div>
+  </footer>
+
+  <dialog id="lightbox" aria-label="Screenshot">
+    <form method="dialog"><button class="close" aria-label="Close">×</button></form>
+    <img alt="">
+  </dialog>
+
+  <script>
+    (function () {
+      var box = document.getElementById('lightbox');
+      if (!box || typeof box.showModal !== 'function') return;
+      var big = box.querySelector('img');
+      document.querySelectorAll('a.shot').forEach(function (a) {
+        a.addEventListener('click', function (e) {
+          e.preventDefault();
+          var img = a.querySelector('img');
+          big.src = a.href;
+          big.alt = img ? img.alt : '';
+          box.showModal();
+        });
+      });
+      box.addEventListener('click', function (e) { if (e.target === box) box.close(); });
+    })();
+  </script>
+</body>
+</html>
